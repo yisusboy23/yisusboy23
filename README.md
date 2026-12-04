@@ -36,7 +36,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🍇 <a href="https://github.com/yisusboy23/Uvas">Uvas</a></h3>
+      <h3> <a href="https://github.com/yisusboy23/Uvas">Uvas</a></h3>
       <b>Sistema inteligente para viticultura en Tarija</b><br><br>
       App web que recibe datos de la uva y del clima (Brix, pH, acidez, temperatura, humedad, lluvia, suelo y variedad) y predice el <b>mejor destino de la cosecha</b>: vino tinto, vino blanco, singani o uva de mesa. Compara una <b>red neuronal</b> con un <b>árbol de decisión</b>.<br><br>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
@@ -45,7 +45,7 @@
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
     </td>
     <td width="50%" valign="top">
-      <h3>🛒 <a href="https://github.com/yisusboy23/sistemaventasncapas">Sistema de ventas</a></h3>
+      <h3> <a href="https://github.com/yisusboy23/sistemaventasncapas">Sistema de ventas</a></h3>
       <b>Aplicación de escritorio en N capas</b><br><br>
       Gestiona ventas, productos, clientes, proveedores e ingresos de una tienda. Arquitectura en <b>4 capas</b> (Modelos, DAL, BSS y Vista) con interfaces según el rol: gerente, supervisor y vendedor. Incluye el script de la base de datos (14 tablas).<br><br>
       <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#">
@@ -55,7 +55,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤝 <a href="https://github.com/yisusboy23/GitHubCRMProyecto">CRM</a></h3>
+      <h3> <a href="https://github.com/yisusboy23/GitHubCRMProyecto">CRM</a></h3>
       <b>Proyecto final</b><br><br>
       Sistema CRM de escritorio con gestión de clientes, productos, kits, carritos de compra, roles y permisos, <b>auditoría de acciones</b> y reportes de ventas y clientes. Acceso separado para administrador, gerente y cliente.<br><br>
       <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#">
@@ -63,7 +63,7 @@
       <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server">
     </td>
     <td width="50%" valign="top">
-      <h3>⚔️ <a href="https://github.com/yisusboy23/SculkeritegreatswordAprietaMod">Sculkerite Greatsword</a></h3>
+      <h3> <a href="https://github.com/yisusboy23/SculkeritegreatswordAprietaMod">Sculkerite Greatsword</a></h3>
       <b>Mod de Minecraft 1.20.1 (Forge)</b><br><br>
       Mod con más de <b>20 criaturas y golems</b> nuevos, armas y herramientas (gran espada con dash, guadaña, paxel), <b>5 encantamientos propios</b>, huevos, bloques, efectos de poción y un disco de música. Usa <b>GeckoLib</b> para las animaciones y <b>Mixin</b> para modificar el comportamiento del juego. Más de 200 clases Java y disponible en español e inglés.<br><br>
       <img src="https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
