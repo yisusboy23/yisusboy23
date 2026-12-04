@@ -19,6 +19,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#">
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
@@ -62,10 +63,13 @@
       <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server">
     </td>
     <td width="50%" valign="top">
-      <h3>🎨 <a href="https://github.com/yisusboy23/PIXART">PIXART</a></h3>
-      <b>[ESCRIBE AQUÍ EL SUBTÍTULO DEL PROYECTO]</b><br><br>
-      [ESCRIBE AQUÍ 2 O 3 LÍNEAS: qué hace PIXART, para quién es y qué lo hace especial.]<br><br>
-      <img src="https://img.shields.io/badge/TECNOLOG%C3%8DA-555555?style=flat-square" alt="Tecnología">
+      <h3>⚔️ <a href="https://github.com/yisusboy23/SculkeritegreatswordAprietaMod">Sculkerite Greatsword</a></h3>
+      <b>Mod de Minecraft 1.20.1 (Forge)</b><br><br>
+      Mod con más de <b>20 criaturas y golems</b> nuevos, armas y herramientas (gran espada con dash, guadaña, paxel), <b>5 encantamientos propios</b>, huevos, bloques, efectos de poción y un disco de música. Usa <b>GeckoLib</b> para las animaciones y <b>Mixin</b> para modificar el comportamiento del juego. Más de 200 clases Java y disponible en español e inglés.<br><br>
+      <img src="https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+      <img src="https://img.shields.io/badge/Forge-1F2D3D?style=flat-square&logo=curseforge&logoColor=white" alt="Forge">
+      <img src="https://img.shields.io/badge/GeckoLib-2E7D32?style=flat-square" alt="GeckoLib">
+      <img src="https://img.shields.io/badge/Mixin-6A1B9A?style=flat-square" alt="Mixin">
     </td>
   </tr>
 </table>
