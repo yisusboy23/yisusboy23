@@ -1,54 +1,90 @@
-<h1 align="center">👋 Hola, soy Jesús Rafael Avilés Poita</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:8957e5&height=200&section=header&text=Jes%C3%BAs%20Rafael%20Avil%C3%A9s%20Poita&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20de%20software%20%C2%B7%20Bases%20de%20datos%20%C2%B7%20Inteligencia%20Artificial&descSize=16&descAlignY=58" width="100%" alt="banner">
+
+<h3 align="center">👋 ¡Hola! Soy Jesús</h3>
 
 <p align="center">
   Estudiante de sistemas y desarrollador de software en Bolivia 🇧🇴<br>
-  Me interesa construir sistemas de gestión con bases de datos y aplicar inteligencia artificial a problemas reales.
+  Me interesa construir sistemas de gestión con bases de datos<br>
+  y aplicar inteligencia artificial a problemas reales.
 </p>
 
 <p align="center">
-  <a href="mailto:TU_CORREO@ejemplo.com"><img src="https://img.shields.io/badge/Correo-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"></a>
-  <a href="https://www.linkedin.com/in/TU_USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:javilestja123@gmail.com"><img src="https://img.shields.io/badge/Escr%C3%ADbeme-javilestja123@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"></a>
 </p>
 
 ---
 
 ## 🛠️ Tecnologías
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET">
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+</p>
 
 ---
 
 ## 🚀 Proyectos destacados
 
-### 🍇 [Uvas: Sistema inteligente para viticultura en Tarija](https://github.com/yisusboy23/Uvas)
-Aplicación web que recibe datos de la uva y del clima (Brix, pH, acidez, temperatura, humedad, lluvia, suelo y variedad) y predice **el mejor destino de la cosecha**: vino tinto, vino blanco, singani o uva de mesa. Compara dos modelos: una **red neuronal** y un **árbol de decisión**.
-
-**Stack:** Python · TensorFlow/Keras · scikit-learn · Streamlit
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🍇 <a href="https://github.com/yisusboy23/Uvas">Uvas</a></h3>
+      <b>Sistema inteligente para viticultura en Tarija</b><br><br>
+      App web que recibe datos de la uva y del clima (Brix, pH, acidez, temperatura, humedad, lluvia, suelo y variedad) y predice el <b>mejor destino de la cosecha</b>: vino tinto, vino blanco, singani o uva de mesa. Compara una <b>red neuronal</b> con un <b>árbol de decisión</b>.<br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛒 <a href="https://github.com/yisusboy23/sistemaventasncapas">Sistema de ventas</a></h3>
+      <b>Aplicación de escritorio en N capas</b><br><br>
+      Gestiona ventas, productos, clientes, proveedores e ingresos de una tienda. Arquitectura en <b>4 capas</b> (Modelos, DAL, BSS y Vista) con interfaces según el rol: gerente, supervisor y vendedor. Incluye el script de la base de datos (14 tablas).<br><br>
+      <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#">
+      <img src="https://img.shields.io/badge/Windows_Forms-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows Forms">
+      <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤝 <a href="https://github.com/yisusboy23/GitHubCRMProyecto">CRM</a></h3>
+      <b>Proyecto final</b><br><br>
+      Sistema CRM de escritorio con gestión de clientes, productos, kits, carritos de compra, roles y permisos, <b>auditoría de acciones</b> y reportes de ventas y clientes. Acceso separado para administrador, gerente y cliente.<br><br>
+      <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#">
+      <img src="https://img.shields.io/badge/Windows_Forms-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows Forms">
+      <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server">
+    </td>
+    <td width="50%" valign="middle" align="center">
+      <h3>✨ Más por venir</h3>
+      Estoy trabajando en nuevos proyectos.<br>
+      ¡Mantente atento a mi perfil!
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🛒 [Sistema de ventas en N capas](https://github.com/yisusboy23/sistemaventasncapas)
-Aplicación de escritorio para gestionar ventas, productos, clientes, proveedores e ingresos de una tienda. Arquitectura en **4 capas** (Modelos, DAL, BSS y Vista) con interfaces distintas según el rol: gerente, supervisor y vendedor. Incluye el script de la base de datos (14 tablas).
+## 📊 Estadísticas de GitHub
 
-**Stack:** C# · Windows Forms · SQL Server · Arquitectura en capas
-
----
-
-### 🤝 [CRM: Proyecto final](https://github.com/yisusboy23/GitHubCRMProyecto)
-Sistema CRM de escritorio con gestión de clientes, productos, kits, carritos de compra, roles y permisos, **auditoría de acciones de usuarios** y reportes de ventas y clientes. Incluye acceso separado para administrador, gerente y cliente.
-
-**Stack:** C# · Windows Forms · SQL Server · Arquitectura en capas
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=yisusboy23&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yisusboy23&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados">
+</p>
 
 ---
 
 ## 📫 Contacto
 
-Estoy abierto a pasantías y oportunidades como desarrollador junior. Escríbeme por correo o LinkedIn.
+<p align="center">
+  Estoy abierto a pasantías y oportunidades como desarrollador junior.<br>
+  📧 <a href="mailto:javilestja123@gmail.com">javilestja123@gmail.com</a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,100:1f6feb&height=100&section=footer" width="100%" alt="footer">
