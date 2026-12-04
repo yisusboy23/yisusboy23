@@ -61,21 +61,22 @@
       <img src="https://img.shields.io/badge/Windows_Forms-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows Forms">
       <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server">
     </td>
-    <td width="50%" valign="middle" align="center">
-      <h3>✨ Más por venir</h3>
-      Estoy trabajando en nuevos proyectos.<br>
-      ¡Mantente atento a mi perfil!
+    <td width="50%" valign="top">
+      <h3>🎨 <a href="https://github.com/yisusboy23/PIXART">PIXART</a></h3>
+      <b>[ESCRIBE AQUÍ EL SUBTÍTULO DEL PROYECTO]</b><br><br>
+      [ESCRIBE AQUÍ 2 O 3 LÍNEAS: qué hace PIXART, para quién es y qué lo hace especial.]<br><br>
+      <img src="https://img.shields.io/badge/TECNOLOG%C3%8DA-555555?style=flat-square" alt="Tecnología">
     </td>
   </tr>
 </table>
 
 ---
 
-## 📊 Estadísticas de GitHub
+## 🌐 GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=yisusboy23&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yisusboy23&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados">
+  <a href="https://github.com/yisusboy23?tab=repositories"><img src="https://img.shields.io/badge/Ver_todos_mis_repositorios-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios"></a>
+  <a href="https://github.com/yisusboy23?tab=followers"><img src="https://img.shields.io/github/followers/yisusboy23?style=for-the-badge&logo=github&label=Seguidores&color=1f6feb" alt="Seguidores"></a>
 </p>
 
 ---
